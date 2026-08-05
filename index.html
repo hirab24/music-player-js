@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="music-player">
+
+        <!-- Album Cover -->
+        <div class="cover">
+            <img src="assets/images/cover1.jpg" alt="Album Cover" id="cover">
+        </div>
+
+        <!-- Song Info -->
+        <div class="song-info">
+            <h2 id="title">Song Title</h2>
+            <p id="artist">Artist Name</p>
+        </div>
+
+        <!-- Audio -->
+        <audio id="audio"></audio>
+
+        <!-- Time -->
+        <div class="time">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <!-- Progress Bar -->
+        <input
+            type="range"
+            id="progress"
+            value="0"
+            min="0"
+            max="100">
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="prev">
+                <i class="fas fa-backward"></i>
+            </button>
+
+            <button id="play">
+                <i class="fas fa-play"></i>
+            </button>
+
+            <button id="next">
+                <i class="fas fa-forward"></i>
+            </button>
+
+            <button id="shuffle">
+    <i class="fas fa-random"></i>
+</button>
+
+<button id="repeat">
+    <i class="fas fa-redo"></i>
+</button>
+
+        </div>
+
+        <!-- Volume -->
+        <div class="volume">
+
+            <i class="fas fa-volume-up"></i>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+        <!-- Playlist -->
+        <div class="playlist">
+
+            <h3>Playlist</h3>
+
+            <ul id="playlist">
+                <!-- Songs JavaScript se add honge -->
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
